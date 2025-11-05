@@ -9,7 +9,7 @@ os.environ['TF_ENABLE_ONEDNN_OPTS'] = '0'
 
 
 app = Flask(__name__)
-model = load_model("C:/Users/vibhor/Desktop/derm/Skin-Disease-Prediction/skin_disease_model.h5")
+model = load_model("skin_disease_model.h5")
 
 
 #Defining the classes
